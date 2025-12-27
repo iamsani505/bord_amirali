@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جشن پیروزی ۹ - ۱</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            /* یک پس‌زمینه رنگی و جذاب برای نشان دادن افکت شیشه‌ای */
+            background: linear-gradient(45deg, #1a2a6c, #b21f1f, #fdbb2d);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .glass-card {
+            /* استایل اصلی شیشه‌ای */
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            padding: 40px;
+            width: 90%;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .score-title {
+            font-size: 5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            display: block;
+        }
+
+        .statement {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin: 20px 0;
+            color: #f0f0f0;
+        }
+
+        .divider {
+            height: 2px;
+            background: rgba(255,255,255,0.3);
+            margin: 20px auto;
+            width: 80%;
+        }
+
+        .results {
+            margin-top: 30px;
+        }
+
+        .winner {
+            font-size: 2.5rem;
+            color: #4dfd7a;
+            font-weight: 900;
+            text-shadow: 0 0 15px rgba(77, 253, 122, 0.5);
+            margin-bottom: 10px;
+        }
+
+        .loser {
+            font-size: 1.8rem;
+            color: #ff4d4d;
+            font-weight: bold;
+            opacity: 0.8;
+            text-decoration: line-through;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #fdbb2d;
+            color: #000;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glass-card">
+        <span class="score-title">۹ - ۱</span>
+        
+        <p class="statement">
+            ما با وجود کمبود امکانات و تبعیض، بازی را ۹ - ۱ بردیم و این را در تاریخ ثبت نمودیم؛ 
+            در حالی که حریف به ناچار شروع به انکار کرد.
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="results">
+            <div class="winner">امیر علی برنده</div>
+            <div class="loser">محمد حسین بازنده</div>
+        </div>
+
+        <div class="badge">نتیجه نهایی و قطعی</div>
+        
+        <p style="margin-top: 25px; font-size: 0.9rem; opacity: 0.7;">
+            * تاریخ هرگز فاتحان را فراموش نخواهد کرد *
+        </p>
+    </div>
+
+</body>
+</html>
